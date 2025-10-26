@@ -1,5 +1,4 @@
-# IDECEP — Comprovação Matemática e Empírica do Índice de Desenvolvimento Econômico pela Capacidade de Execução Pública
-
+# IDECEP — Comprovação Matemática e Empírica do Índice de Desenvolvimento Econômico e Eficiência Pública
 
 ## Visão Geral
 
