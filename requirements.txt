@@ -1,0 +1,7 @@
+pandas
+numpy
+statsmodels
+matplotlib
+ruptures
+seaborn
+scikit-learn

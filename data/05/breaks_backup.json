@@ -1,0 +1,22 @@
+{
+  "receita_breaks": {
+    "break_indices": [
+      20,
+      45
+    ],
+    "idecep_mean_by_regime": {
+      "0": 2.187719808057887,
+      "1": -1.7501758464463097
+    }
+  },
+  "despesa_breaks": {
+    "break_indices": [
+      20,
+      45
+    ],
+    "idecep_mean_by_regime": {
+      "0": 2.187719808057887,
+      "1": -1.7501758464463097
+    }
+  }
+}
